@@ -71,7 +71,7 @@ what determines the quality (precision) of a remembered representation? Select a
 
 *Kim, Won, Acebo, & Zhang · VSS 2025 conference poster*
 
-Distinguishing similar objects in long-term memory (LTM) can interfere with the precision of short-term memory (STM). In a dual-task experiment, a high demand on lure discrimination reduced the precision of STM for orientations, while it had a little impact on the memory probability of STM. These behavioral findings support the idea of representational competition between STM precision and LTM lure discrimination.
+Descriminating similar objects in long-term memory (LTM) can interfere with the precision of maintained representation in visual short-term memory (STM). In a dual-task experiment designed to induce a direct competition between distinct memory processes, it was found that a high demand on LTM lure discrimination reduced the precision of STM for orientations. These behavioral findings support the idea of representational competition between STM precision and LTM lure discrimination.
 
 ![ROC mixture-model estimates in Experiment 2 (n = 44). Precision (d′) was reduced during MST lure trials relative to target and foil trials; memory-success probability (Pm, labeled capacity) showed no detected difference.](images/stm-ltm-precision-results.png){fig-alt="Two bar charts from the VSS 2025 poster. Precision d-prime is lower for lure trials than for target or foil trials. Memory-success probability Pm is similar across the three trial types." .research-figure}
 
@@ -81,11 +81,11 @@ Distinguishing similar objects in long-term memory (LTM) can interfere with the 
 
 ::: {.research-project}
 
-### Separating memory strength and precision with random-dot motion
+### Separating visual working memory strength and precision with random-dot motion
 
 *Kim, Ma, Liu, & Zhang · VSS 2026 conference poster*
 
-Does a less accurate memory reflect a weaker signal or a less precise representation? Using a random-dot motion (RDM) recall task and a modified Target Confusability Competition model (Schurgin, M. W., Wixted, J. T., & Brady, T. F. 2020), we estimated memory strength (d′) and precision (κ) separately.
+Does a less accurate memory reflect a weaker signal or a less precise representation? Using a random-dot motion (RDM) recall task and a modified Target Confusability Competition model (Schurgin, M. W., Wixted, J. T., & Brady, T. F. 2020), we estimated memory strength (d′) and precision (κ) separately, and found both estimates are selectively influenced by distinct noise manipulations.
 
 **Motion variability:** Increasing directional noise from low to moderate levels reduced precision with little change in strength. At the highest noise level, both estimates worsened.
 
